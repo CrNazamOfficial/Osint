@@ -11,8 +11,10 @@ Investigasi jejak informasi institusi berbasis NPSN. Tidak membutuhkan API key, 
 
 ## Termux / Linux
 ```bash
-pkg update -y
-pkg install python -y
+pkg update -y && pkg upgrade -y
+pkg install python git -y
+git clone https://github.com/CrNazamOfficial/Osint.git
+cd Osint
 pip install -r requirements.txt
 python main.py
 ```
